@@ -76,10 +76,7 @@ const ringkasan = (req, res) => {
     .map((e) => e.stok)
     .reduce((acc, curr) => acc + curr, 0);
 
-  const rataRataStok = 0;
-  if (totalBuku > 0) {
-    rataRataStok += Math.floor(totalStok / totalBuku);
-  }
+  const rataRataStok = totalBuku > 0 ? Math.floor(totalStok / totalBuku) : 0;
 
   const batasStokMenipis = 8;
 
